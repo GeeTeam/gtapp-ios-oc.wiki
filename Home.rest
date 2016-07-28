@@ -269,15 +269,15 @@ ActivityIndicatorViewType:
 
 GTIndicatorSystemType
 
-.. image:: img/indicator_system.png
+.. image:: https://github.com/GeeTeam/gtapp-ios-oc/blob/master/img/indicator_system.png
 
 GTIndicatorDefaultType
 
-.. image:: img/indicator_default.png
+.. image:: https://github.com/GeeTeam/gtapp-ios-oc/blob/master/img/indicator_default.png
 
 GTIndicatorCustomType(sample), 可根据需要修改
 
-.. image:: img/indicator_custom_sample.png
+.. image:: https://github.com/GeeTeam/gtapp-ios-oc/blob/master/img/indicator_custom_sample.png
 
 HTTPS支持(非必要方法,默认不使用https)
 -------------------------------------------------------------------
